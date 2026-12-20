@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<meta charset="utf-8">
+<meta name="viewport" content=
+"width device-width, initial-scale=1.0">
+
+<head>
+<title> Student Registration form</title>
+</head>
+
+<body>
+
+<h2> Student Registration Form </h2>
+  
+<form action="#"method="post">
+
+<fieldset>
+<legend> STUDENT DETAIL </legend>
+
+<label for="fullname"> Full Name: </label>
+<input type="text" id="fullname" 
+name="fullname" required>
+
+<br> <br>
+
+<label for="email"> Email:</label>
+<input type="email" id="email" name="email" required>
+
+<br> <br>
+  
+<label for="dob"> Date of birth: </label>
+<input type="date" id="dob" 
+name="dob" required>
+
+<br> <br>
+
+<lable for="phone"> Phone number: </lable>
+<input type="tel" id="phone" 
+name="phone" placeholder="Enter Phone number">
+
+<br> <br>
+
+<label for="password"> Password: </label>
+<input type="password" id ="password"
+name="password" required>
+
+<br><br>
+
+<legend> Gender: </legend>
+<input type="radio" id="Male" 
+value="Male" name="gender">
+<label for="male"> Male</label>
+  
+<legend> Gender: </legend>
+<input type="radio" id="Female" 
+value="Female" name="gender">
+<label for="Femaleale"> Female</label>
+
+<br><br>
+
+<lable for="course"> Course</lable>
+<select id="course" name="course">
+<option value=""> Choose a Course</option>
+<option value="HTML">HTML</option>
+<option value="CSS">CSS</option>
+<option value="JavaScript">JavaScript</option>
+</select>
+
+<br><br>
+
+<legend> Interest</legend>
+<input type="checkbox" id="coding"
+name="Interest" value="coding">
+<lable for="coding">Coding</lable>
+<br>
+
+<input type="checkbox" id="reading"
+name="Interest" value="reading">
+<label for="reading">Reading</label>
+<br>
+
+<input type="checkbox" id="sport"
+name="Interest" value="sport">
+<label for="sport">Sport</label>
+<br>
+
+<input type="checkbox" id="music"
+name="Interest" value="music">
+<label for="music">Music</label>
+<br><br>
+
+<lable for="message"> Your Message Here</lable>
+<textarea id="message" name="message"
+rows="5" cols="35" placeholder="Drop Your Message Here ....">
+</textarea>
+<br><br>
+
+<button type="submit"> SUBMIT</button>
+<button type="reset"> RESET</button>
+</fieldset>
+  
+</form>
+
+</body>
+
+</html>
